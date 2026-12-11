@@ -8096,6 +8096,24 @@ entries:
     version: 0.1.0
   ostorage-srv:
   - apiVersion: v2
+    appVersion: 1.8.0
+    created: "2026-12-11T10:23:13.598348976Z"
+    description: Restorecommerce ostorage-srv
+    digest: f348946e8a5290cd525615faa20251762643d571b68b2208724f10d1b9184e6d
+    home: https://docs.restorecommerce.io/ostorage-srv/index.html
+    icon: https://avatars0.githubusercontent.com/u/8339525
+    maintainers:
+    - email: info@restorecommerce.io
+      name: restorecommerce
+      url: https://restorecommerce.io/
+    name: ostorage-srv
+    sources:
+    - https://github.com/restorecommerce/ostorage-srv
+    type: application
+    urls:
+    - https://github.com/restorecommerce/charts/releases/download/ostorage-srv-0.1.42/ostorage-srv-0.1.42.tgz
+    version: 0.1.42
+  - apiVersion: v2
     appVersion: 1.7.1
     created: "2026-11-04T12:44:53.331198678Z"
     description: Restorecommerce ostorage-srv
@@ -24603,4 +24621,4 @@ entries:
     urls:
     - https://github.com/restorecommerce/helm/releases/download/system-0.1.0/system-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-11T10:02:34.014394903Z"
+generated: "2026-12-11T10:23:13.599561569Z"
