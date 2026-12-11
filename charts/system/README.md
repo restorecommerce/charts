@@ -1,6 +1,6 @@
 # system
 
-![Version: 0.1.175](https://img.shields.io/badge/Version-0.1.175-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.1.176](https://img.shields.io/badge/Version-0.1.176-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 A Helm chart for the Restorecommerce system
 
@@ -42,7 +42,7 @@ helm install --create-namespace -n restorecommerce elastic-operator elastic/eck-
 |------------|------|---------|
 | https://charts.rustfs.com | rustfs | 0.6.0 |
 | oci://ghcr.io/restorecommerce/charts | access-control-srv | 0.1.52 |
-| oci://ghcr.io/restorecommerce/charts | catalog-srv | 0.1.36 |
+| oci://ghcr.io/restorecommerce/charts | catalog-srv | 0.1.37 |
 | oci://ghcr.io/restorecommerce/charts | facade-srv | 0.1.48 |
 | oci://ghcr.io/restorecommerce/charts | fulfillment-srv | 0.1.52 |
 | oci://ghcr.io/restorecommerce/charts | identity-srv | 0.1.77 |
@@ -52,6 +52,6 @@ helm install --create-namespace -n restorecommerce elastic-operator elastic/eck-
 | oci://ghcr.io/restorecommerce/charts | ostorage-srv | 0.1.42 |
 | oci://ghcr.io/restorecommerce/charts | payment-srv | 0.1.22 |
 | oci://ghcr.io/restorecommerce/charts | pdf-rendering-srv | 0.2.16 |
-| oci://ghcr.io/restorecommerce/charts | rendering-srv | 0.1.44 |
+| oci://ghcr.io/restorecommerce/charts | rendering-srv | 0.1.45 |
 | oci://ghcr.io/restorecommerce/charts | resource-srv | 0.1.38 |
 | oci://ghcr.io/restorecommerce/charts | scheduling-srv | 0.1.38 |
