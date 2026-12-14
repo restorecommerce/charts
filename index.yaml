@@ -5198,6 +5198,24 @@ entries:
     version: 0.1.0
   invoicing-srv:
   - apiVersion: v2
+    appVersion: 1.7.1
+    created: "2026-12-14T10:42:48.658836687Z"
+    description: Restorecommerce invoicing-srv
+    digest: 737886b5379767833ceab2a722ab63254f79d5844b577a256fd48b64198898c6
+    home: https://docs.restorecommerce.io/invoicing-srv/index.html
+    icon: https://avatars0.githubusercontent.com/u/8339525
+    maintainers:
+    - email: info@restorecommerce.io
+      name: restorecommerce
+      url: https://restorecommerce.io/
+    name: invoicing-srv
+    sources:
+    - https://github.com/restorecommerce/invoicing-srv
+    type: application
+    urls:
+    - https://github.com/restorecommerce/charts/releases/download/invoicing-srv-0.1.42/invoicing-srv-0.1.42.tgz
+    version: 0.1.42
+  - apiVersion: v2
     appVersion: 1.7.0
     created: "2026-10-20T11:20:20.521707225Z"
     description: Restorecommerce invoicing-srv
@@ -24900,4 +24918,4 @@ entries:
     urls:
     - https://github.com/restorecommerce/helm/releases/download/system-0.1.0/system-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-11T14:39:19.851779868Z"
+generated: "2026-12-14T10:42:48.660090082Z"
