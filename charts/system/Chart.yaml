@@ -39,7 +39,7 @@ dependencies:
 - condition: invoicing-srv.enabled
   name: invoicing-srv
   repository: oci://ghcr.io/restorecommerce/charts
-  version: 0.1.41
+  version: 0.1.42
 - condition: ordering-srv.enabled
   name: ordering-srv
   repository: oci://ghcr.io/restorecommerce/charts
@@ -68,4 +68,4 @@ maintainers:
   url: https://restorecommerce.io/
 name: system
 type: application
-version: 0.1.177
+version: 0.1.178
