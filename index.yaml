@@ -7033,6 +7033,24 @@ entries:
     version: 0.1.0
   ordering-srv:
   - apiVersion: v2
+    appVersion: 0.6.4
+    created: "2026-12-17T12:57:21.486398577Z"
+    description: Restorecommerce ordering-srv
+    digest: 8d350877976e17341c38a2faec9538106e29b5068cd60f65e411caab3f3cf273
+    home: https://docs.restorecommerce.io/ordering-srv/index.html
+    icon: https://avatars0.githubusercontent.com/u/8339525
+    maintainers:
+    - email: info@restorecommerce.io
+      name: restorecommerce
+      url: https://restorecommerce.io/
+    name: ordering-srv
+    sources:
+    - https://github.com/restorecommerce/ordering-srv
+    type: application
+    urls:
+    - https://github.com/restorecommerce/charts/releases/download/ordering-srv-0.1.64/ordering-srv-0.1.64.tgz
+    version: 0.1.64
+  - apiVersion: v2
     appVersion: 0.6.3
     created: "2026-12-11T09:50:14.774039013Z"
     description: Restorecommerce ordering-srv
@@ -24993,4 +25011,4 @@ entries:
     urls:
     - https://github.com/restorecommerce/helm/releases/download/system-0.1.0/system-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-14T10:54:34.742239859Z"
+generated: "2026-12-17T12:57:21.48773512Z"
