@@ -31,7 +31,7 @@ dependencies:
   version: 0.1.42
 - name: ordering-srv
   repository: oci://ghcr.io/restorecommerce/charts
-  version: 0.1.63
+  version: 0.1.64
 - name: payment-srv
   repository: oci://ghcr.io/restorecommerce/charts
   version: 0.1.22
@@ -44,5 +44,5 @@ dependencies:
 - name: rustfs
   repository: https://charts.rustfs.com
   version: 0.6.0
-digest: sha256:53ae7eb99a2a71bbde333695e906528273d3f2e1019581e53c02820c7be7dc8a
-generated: "2026-12-14T10:53:27.498328743Z"
+digest: sha256:7e9594b8e450f2c35e350aa4c45e1c3d0da682c3f08de01c5d42dcbaeb81465b
+generated: "2026-12-17T13:08:33.672766268Z"
