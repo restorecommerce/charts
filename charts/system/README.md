@@ -1,6 +1,6 @@
 # system
 
-![Version: 0.1.180](https://img.shields.io/badge/Version-0.1.180-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.1.181](https://img.shields.io/badge/Version-0.1.181-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 A Helm chart for the Restorecommerce system
 
@@ -44,7 +44,7 @@ helm install --create-namespace -n restorecommerce elastic-operator elastic/eck-
 | oci://ghcr.io/restorecommerce/charts | access-control-srv | 0.1.52 |
 | oci://ghcr.io/restorecommerce/charts | catalog-srv | 0.1.37 |
 | oci://ghcr.io/restorecommerce/charts | facade-srv | 0.1.48 |
-| oci://ghcr.io/restorecommerce/charts | fulfillment-srv | 0.1.52 |
+| oci://ghcr.io/restorecommerce/charts | fulfillment-srv | 0.1.53 |
 | oci://ghcr.io/restorecommerce/charts | identity-srv | 0.1.77 |
 | oci://ghcr.io/restorecommerce/charts | invoicing-srv | 0.1.42 |
 | oci://ghcr.io/restorecommerce/charts | notification-srv | 0.1.42 |
